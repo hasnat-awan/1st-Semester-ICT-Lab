@@ -1,2 +1,3 @@
-# 1st-Semester-ICT-Lab
-Lab Task 1
+ 1st-Semester-ICT-Lab
+ Roll no: 2026 SE 31
+ Name: Hasnat Qadeer
